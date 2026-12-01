@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Coyote1477
+- 👋 Hi, I’m @JB1477
 - 👀 I’m interested in full stack developing
 - 🌱 I’m currently learning CSS Code
 - 💞️ I’m looking to collaborate on diferentes companies
